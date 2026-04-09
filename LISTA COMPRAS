@@ -1,0 +1,21 @@
+#EJERCICIO 1
+#LISTA DE COMPRAS - PYTHON
+# Estructura: LISTA DINAMICA (list)
+
+def main():
+    print(" LISTA DE COMPRAS DE ALIMENTOS ") # 1. Crear lista de recados
+    compras = []
+    print("  INGRESANDO PRODUCTOS ") # 2. Ingreso de la informacion
+    for i in range(3):
+        producto = input(f" Producto {i+1}: ")  # Datos a ingresar
+        compras.append(producto)
+    extra = input( "Ingresar datos adicionales: " )
+    compras.append(extra)
+    print(f"  Producto agregado correctamente. ") # 4. Mostrar la lista nuevamente implementando el nuevo dato
+    print(f"  LISTA ACTUAL ({len(compras)} productos):")
+    for i, item in enumerate(compras, 1):
+        print(f"{i}. {item}")
+    print(f" Todos los productos listos para comprar. ")
+# Ejecutar
+if __name__ == "__main__":
+    main()
